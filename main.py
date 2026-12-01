@@ -5,7 +5,7 @@ to /output/entry.txt. Deterministic, stdlib only, no network.
 """
 import os
 
-ENTRY = "Well-done steak isn't a preference, it's flavor in witness protection."
+ENTRY = "Well-done steak isn't a preference, it's a eulogy you can chew."
 
 
 def main() -> None:
