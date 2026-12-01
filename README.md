@@ -1,8 +1,8 @@
 # The Dinner Table Argument Line — dinner-table-1202
 
-![make.fun bounty](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1.svg)
-![rank](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/adzinsyariif/dinner-table-1202/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/adzinsyariif/dinner-table-1202/reward.svg)
+[![make.fun · u-hamsyh-the-dinner-table-argument-line-7ea9b9b1](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
+[![rank](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/adzinsyariif/dinner-table-1202/rank.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
+[![reward](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/adzinsyariif/dinner-table-1202/reward.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
 
 Entry for the make.fun bounty **The Dinner Table Argument Line**
 (`u-hamsyh-the-dinner-table-argument-line-7ea9b9b1`).
